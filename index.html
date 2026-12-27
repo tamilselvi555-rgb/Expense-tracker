@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h1>My Expense Tracker</h1>
+    <h2>Total: ₹<span id="total">0</span></h2>
+
+    <input id="name" placeholder="Expense name- Food">
+    <input id="amount" type="number" placeholder="Amount - 200">
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+      <option>Other</option>
+    </select>
+    <button onclick="addExpense()">Add Expense</button>
+
+    <ul id="list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
